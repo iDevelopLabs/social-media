@@ -1,0 +1,44 @@
+{
+ "updated": "2026-12-12T17:35:41+02:00",
+ "profiles": {
+  "instagram": "https://www.instagram.com/ideveloplabs/",
+  "tiktok": "https://www.tiktok.com/@idevelop.labs",
+  "youtube": "https://www.youtube.com/channel/UCDgowzc2m0mFTKWBX-l5Mmg",
+  "x": "https://x.com/ideveloplabs"
+ },
+ "items": [
+  {
+   "id": "2026-12-12-sat-ipilly-reel",
+   "post_id": "2026-12-12-sat-ipilly",
+   "kind": "reel",
+   "product": "ipilly",
+   "product_name": "iPilly",
+   "series": "Did I Take It?",
+   "date": "2026-12-12T17:00:00+02:00",
+   "caption": "Give each reminder its own pill shape and colours",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-12-sat-ipilly-reel.jpg"
+  },
+  {
+   "id": "2026-12-11-fri-8bitpaycheck-reel",
+   "post_id": "2026-12-11-fri-8bitpaycheck",
+   "kind": "reel",
+   "product": "8bitpaycheck",
+   "product_name": "8-Bit Paycheck",
+   "series": "Bit's Money Quest",
+   "date": "2026-12-11T17:00:00+02:00",
+   "caption": "Your weekly money check-in in 3 stats",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-11-fri-8bitpaycheck-reel.jpg"
+  },
+  {
+   "id": "2026-12-10-thu-ipositive-reel",
+   "post_id": "2026-12-10-thu-ipositive",
+   "kind": "reel",
+   "product": "ipositive",
+   "product_name": "iPositive",
+   "series": "One Good Thing",
+   "date": "2026-12-10T17:00:00+02:00",
+   "caption": "Name one thing that went right today.",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-10-thu-ipositive-reel.jpg"
+  }
+ ]
+}
