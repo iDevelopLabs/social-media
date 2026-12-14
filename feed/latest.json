@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:35:41+02:00",
+ "updated": "2026-12-14T08:40:14+02:00",
  "profiles": {
   "instagram": "https://www.instagram.com/ideveloplabs/",
   "tiktok": "https://www.tiktok.com/@idevelop.labs",
@@ -7,6 +7,17 @@
   "x": "https://x.com/ideveloplabs"
  },
  "items": [
+  {
+   "id": "2026-12-13-sun-imenses-reel",
+   "post_id": "2026-12-13-sun-imenses",
+   "kind": "reel",
+   "product": "imenses",
+   "product_name": "iMenses",
+   "series": "Inside iMenses",
+   "date": "2026-12-13T17:00:00+02:00",
+   "caption": "One app for every stage: cycle, pregnancy, menopause (in development)",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-13-sun-imenses-reel.jpg"
+  },
   {
    "id": "2026-12-12-sat-ipilly-reel",
    "post_id": "2026-12-12-sat-ipilly",
