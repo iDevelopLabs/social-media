@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:36:46+02:00",
+ "updated": "2026-12-19T08:35:46+02:00",
  "profiles": {
   "instagram": "https://www.instagram.com/ideveloplabs/",
   "tiktok": "https://www.tiktok.com/@idevelop.labs",
@@ -7,6 +7,17 @@
   "x": "https://x.com/ideveloplabs"
  },
  "items": [
+  {
+   "id": "2026-12-18-fri-8bitpaycheck-reel",
+   "post_id": "2026-12-18-fri-8bitpaycheck",
+   "kind": "reel",
+   "product": "8bitpaycheck",
+   "product_name": "8-Bit Paycheck",
+   "series": "Bit's Money Quest",
+   "date": "2026-12-18T17:00:00+02:00",
+   "caption": "Debts are bosses. Savings are quests.",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-18-fri-8bitpaycheck-reel.jpg"
+  },
   {
    "id": "2026-12-17-thu-ipositive-carousel",
    "post_id": "2026-12-17-thu-ipositive",
@@ -94,17 +105,6 @@
    "date": "2026-12-12T17:00:00+02:00",
    "caption": "Give each reminder its own pill shape and colours",
    "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-12-sat-ipilly-reel.jpg"
-  },
-  {
-   "id": "2026-12-11-fri-8bitpaycheck-reel",
-   "post_id": "2026-12-11-fri-8bitpaycheck",
-   "kind": "reel",
-   "product": "8bitpaycheck",
-   "product_name": "8-Bit Paycheck",
-   "series": "Bit's Money Quest",
-   "date": "2026-12-11T17:00:00+02:00",
-   "caption": "Your weekly money check-in in 3 stats",
-   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-11-fri-8bitpaycheck-reel.jpg"
   }
  ]
 }
