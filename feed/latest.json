@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:39:22+02:00",
+ "updated": "2026-12-21T08:39:23+02:00",
  "profiles": {
   "instagram": "https://www.instagram.com/ideveloplabs/",
   "tiktok": "https://www.tiktok.com/@idevelop.labs",
@@ -7,6 +7,28 @@
   "x": "https://x.com/ideveloplabs"
  },
  "items": [
+  {
+   "id": "2026-12-20-sun-labreport-carousel",
+   "post_id": "2026-12-20-sun-labreport",
+   "kind": "carousel",
+   "product": "studio",
+   "product_name": "iDevelop Labs",
+   "series": "Lab Report",
+   "date": "2026-12-20T20:00:00+02:00",
+   "caption": "Lab Report: where to find each product",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-20-sun-labreport-carousel.jpg"
+  },
+  {
+   "id": "2026-12-20-sun-imenses-reel",
+   "post_id": "2026-12-20-sun-imenses",
+   "kind": "reel",
+   "product": "imenses",
+   "product_name": "iMenses",
+   "series": "Inside iMenses",
+   "date": "2026-12-20T17:00:00+02:00",
+   "caption": "Ad-free and privacy-first, from day one",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-20-sun-imenses-reel.jpg"
+  },
   {
    "id": "2026-12-19-sat-ipilly-reel",
    "post_id": "2026-12-19-sat-ipilly",
@@ -83,28 +105,6 @@
    "date": "2026-12-15T17:00:00+02:00",
    "caption": "Plug in when you get home. Charge when it's cheaper.",
    "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-15-tue-chargeonics-reel.jpg"
-  },
-  {
-   "id": "2026-12-14-mon-isplitty-reel",
-   "post_id": "2026-12-14-mon-isplitty",
-   "kind": "reel",
-   "product": "isplitty",
-   "product_name": "iSplitty",
-   "series": "Who Owes Who?",
-   "date": "2026-12-14T17:00:00+02:00",
-   "caption": "Your friend doesn't need an account. Send one link.",
-   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-14-mon-isplitty-reel.jpg"
-  },
-  {
-   "id": "2026-12-13-sun-imenses-reel",
-   "post_id": "2026-12-13-sun-imenses",
-   "kind": "reel",
-   "product": "imenses",
-   "product_name": "iMenses",
-   "series": "Inside iMenses",
-   "date": "2026-12-13T17:00:00+02:00",
-   "caption": "One app for every stage: cycle, pregnancy, menopause (in development)",
-   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-13-sun-imenses-reel.jpg"
   }
  ]
 }
