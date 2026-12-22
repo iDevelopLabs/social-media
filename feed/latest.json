@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:39:23+02:00",
+ "updated": "2026-12-22T08:36:33+02:00",
  "profiles": {
   "instagram": "https://www.instagram.com/ideveloplabs/",
   "tiktok": "https://www.tiktok.com/@idevelop.labs",
@@ -7,6 +7,17 @@
   "x": "https://x.com/ideveloplabs"
  },
  "items": [
+  {
+   "id": "2026-12-21-mon-isplitty-reel",
+   "post_id": "2026-12-21-mon-isplitty",
+   "kind": "reel",
+   "product": "isplitty",
+   "product_name": "iSplitty",
+   "series": "Who Owes Who?",
+   "date": "2026-12-21T17:00:00+02:00",
+   "caption": "Holiday cabin for 6: one link, everyone adds their own costs",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-21-mon-isplitty-reel.jpg"
+  },
   {
    "id": "2026-12-20-sun-labreport-carousel",
    "post_id": "2026-12-20-sun-labreport",
@@ -94,17 +105,6 @@
    "date": "2026-12-15T20:00:00+02:00",
    "caption": "5 things to know before you time your EV charging",
    "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-15-tue-chargeonics-carousel.jpg"
-  },
-  {
-   "id": "2026-12-15-tue-chargeonics-reel",
-   "post_id": "2026-12-15-tue-chargeonics",
-   "kind": "reel",
-   "product": "chargeonics",
-   "product_name": "Chargeonics",
-   "series": "Cheapest Hours",
-   "date": "2026-12-15T17:00:00+02:00",
-   "caption": "Plug in when you get home. Charge when it's cheaper.",
-   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-15-tue-chargeonics-reel.jpg"
   }
  ]
 }
