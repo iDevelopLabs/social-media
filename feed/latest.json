@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:33:29+02:00",
+ "updated": "2026-12-25T08:32:57+02:00",
  "profiles": {
   "instagram": "https://www.instagram.com/ideveloplabs/",
   "tiktok": "https://www.tiktok.com/@idevelop.labs",
@@ -7,6 +7,17 @@
   "x": "https://x.com/ideveloplabs"
  },
  "items": [
+  {
+   "id": "2026-12-24-thu-ipositive-reel",
+   "post_id": "2026-12-24-thu-ipositive",
+   "kind": "reel",
+   "product": "ipositive",
+   "product_name": "iPositive",
+   "series": "One Good Thing",
+   "date": "2026-12-24T17:00:00+02:00",
+   "caption": "Christmas Eve: one good thing, however today went",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-24-thu-ipositive-reel.jpg"
+  },
   {
    "id": "2026-12-23-wed-aiclickempire-reel",
    "post_id": "2026-12-23-wed-aiclickempire",
@@ -94,17 +105,6 @@
    "date": "2026-12-17T20:00:00+02:00",
    "caption": "4 tiny ways to catch a good thing tonight",
    "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-17-thu-ipositive-carousel.jpg"
-  },
-  {
-   "id": "2026-12-17-thu-ipositive-reel",
-   "post_id": "2026-12-17-thu-ipositive",
-   "kind": "reel",
-   "product": "ipositive",
-   "product_name": "iPositive",
-   "series": "One Good Thing",
-   "date": "2026-12-17T17:00:00+02:00",
-   "caption": "Tell me one good thing from today",
-   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-17-thu-ipositive-reel.jpg"
   }
  ]
 }
