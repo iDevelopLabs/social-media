@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:32:54+02:00",
+ "updated": "2026-12-31T08:38:02+02:00",
  "profiles": {
   "instagram": "https://www.instagram.com/ideveloplabs/",
   "tiktok": "https://www.tiktok.com/@idevelop.labs",
@@ -7,6 +7,17 @@
   "x": "https://x.com/ideveloplabs"
  },
  "items": [
+  {
+   "id": "2026-12-30-wed-aiclickempire-reel",
+   "post_id": "2026-12-30-wed-aiclickempire",
+   "kind": "reel",
+   "product": "aiclickempire",
+   "product_name": "AI Click Empire",
+   "series": "Clout Clips",
+   "date": "2026-12-30T17:00:00+02:00",
+   "caption": "I reset everything... and it was worth it",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-30-wed-aiclickempire-reel.jpg"
+  },
   {
    "id": "2026-12-29-tue-chargeonics-reel",
    "post_id": "2026-12-29-tue-chargeonics",
@@ -94,17 +105,6 @@
    "date": "2026-12-23T17:00:00+02:00",
    "caption": "Holiday break? Your AI workers don't take one",
    "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-23-wed-aiclickempire-reel.jpg"
-  },
-  {
-   "id": "2026-12-22-tue-chargeonics-reel",
-   "post_id": "2026-12-22-tue-chargeonics",
-   "kind": "reel",
-   "product": "chargeonics",
-   "product_name": "Chargeonics",
-   "series": "Cheapest Hours",
-   "date": "2026-12-22T17:00:00+02:00",
-   "caption": "Cabin trip? Save the cabin as a station and plan around today's cheapest hours",
-   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-22-tue-chargeonics-reel.jpg"
   }
  ]
 }
