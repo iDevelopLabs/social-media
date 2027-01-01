@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:38:02+02:00",
+ "updated": "2027-01-01T08:37:26+02:00",
  "profiles": {
   "instagram": "https://www.instagram.com/ideveloplabs/",
   "tiktok": "https://www.tiktok.com/@idevelop.labs",
@@ -7,6 +7,39 @@
   "x": "https://x.com/ideveloplabs"
  },
  "items": [
+  {
+   "id": "2026-12-31-thu-ipositive-carousel",
+   "post_id": "2026-12-31-thu-ipositive",
+   "kind": "carousel",
+   "product": "ipositive",
+   "product_name": "iPositive",
+   "series": "One Good Thing",
+   "date": "2026-12-31T20:00:00+02:00",
+   "caption": "365 good things: how to start tomorrow",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-31-thu-ipositive-carousel.jpg"
+  },
+  {
+   "id": "2026-12-31-thu-chargeonics-newformat2-reel",
+   "post_id": "2026-12-31-thu-chargeonics-newformat2",
+   "kind": "reel",
+   "product": "chargeonics",
+   "product_name": "Chargeonics",
+   "series": "New format test",
+   "date": "2026-12-31T17:00:00+02:00",
+   "caption": "Charging your EV at the worst price of the day?",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-31-thu-chargeonics-newformat2-reel.jpg"
+  },
+  {
+   "id": "2026-12-31-thu-ipositive-reel",
+   "post_id": "2026-12-31-thu-ipositive",
+   "kind": "reel",
+   "product": "ipositive",
+   "product_name": "iPositive",
+   "series": "One Good Thing",
+   "date": "2026-12-31T17:00:00+02:00",
+   "caption": "365 good things: start Jan 1",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-31-thu-ipositive-reel.jpg"
+  },
   {
    "id": "2026-12-30-wed-aiclickempire-reel",
    "post_id": "2026-12-30-wed-aiclickempire",
@@ -72,39 +105,6 @@
    "date": "2026-12-26T17:00:00+02:00",
    "caption": "Reminders are local notifications on your phone",
    "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-26-sat-ipilly-reel.jpg"
-  },
-  {
-   "id": "2026-12-25-fri-8bitpaycheck-reel",
-   "post_id": "2026-12-25-fri-8bitpaycheck",
-   "kind": "reel",
-   "product": "8bitpaycheck",
-   "product_name": "8-Bit Paycheck",
-   "series": "Bit's Money Quest",
-   "date": "2026-12-25T17:00:00+02:00",
-   "caption": "Holiday spending: give your gift quest a gold limit",
-   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-25-fri-8bitpaycheck-reel.jpg"
-  },
-  {
-   "id": "2026-12-24-thu-ipositive-reel",
-   "post_id": "2026-12-24-thu-ipositive",
-   "kind": "reel",
-   "product": "ipositive",
-   "product_name": "iPositive",
-   "series": "One Good Thing",
-   "date": "2026-12-24T17:00:00+02:00",
-   "caption": "Christmas Eve: one good thing, however today went",
-   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-24-thu-ipositive-reel.jpg"
-  },
-  {
-   "id": "2026-12-23-wed-aiclickempire-reel",
-   "post_id": "2026-12-23-wed-aiclickempire",
-   "kind": "reel",
-   "product": "aiclickempire",
-   "product_name": "AI Click Empire",
-   "series": "Clout Clips",
-   "date": "2026-12-23T17:00:00+02:00",
-   "caption": "Holiday break? Your AI workers don't take one",
-   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-23-wed-aiclickempire-reel.jpg"
   }
  ]
 }
