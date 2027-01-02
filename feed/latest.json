@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:37:26+02:00",
+ "updated": "2027-01-02T08:32:56+02:00",
  "profiles": {
   "instagram": "https://www.instagram.com/ideveloplabs/",
   "tiktok": "https://www.tiktok.com/@idevelop.labs",
@@ -7,6 +7,17 @@
   "x": "https://x.com/ideveloplabs"
  },
  "items": [
+  {
+   "id": "2027-01-01-fri-8bitpaycheck-reel",
+   "post_id": "2027-01-01-fri-8bitpaycheck",
+   "kind": "reel",
+   "product": "8bitpaycheck",
+   "product_name": "8-Bit Paycheck",
+   "series": "Bit's Money Quest",
+   "date": "2027-01-01T17:00:00+02:00",
+   "caption": "3 money side quests for the new year",
+   "image": "https://ideveloplabs.github.io/social-media/feed/img/2027-01-01-fri-8bitpaycheck-reel.jpg"
+  },
   {
    "id": "2026-12-31-thu-ipositive-carousel",
    "post_id": "2026-12-31-thu-ipositive",
@@ -94,17 +105,6 @@
    "date": "2026-12-27T17:00:00+02:00",
    "caption": "Why we're designing it to feel calm, not clinical",
    "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-27-sun-imenses-reel.jpg"
-  },
-  {
-   "id": "2026-12-26-sat-ipilly-reel",
-   "post_id": "2026-12-26-sat-ipilly",
-   "kind": "reel",
-   "product": "ipilly",
-   "product_name": "iPilly",
-   "series": "Did I Take It?",
-   "date": "2026-12-26T17:00:00+02:00",
-   "caption": "Reminders are local notifications on your phone",
-   "image": "https://ideveloplabs.github.io/social-media/feed/img/2026-12-26-sat-ipilly-reel.jpg"
   }
  ]
 }
